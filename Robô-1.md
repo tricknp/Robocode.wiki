@@ -1,5 +1,4 @@
 # Robô 1
-***
 
 ### Primeiro robô deverá ter a seguinte estrategia 
 
