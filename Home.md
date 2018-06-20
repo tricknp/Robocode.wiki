@@ -1,1 +1,1 @@
-Welcome to the Robocode wiki!
+Bem vindo a wiki do Robocode!
