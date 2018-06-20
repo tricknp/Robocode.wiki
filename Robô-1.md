@@ -1,6 +1,8 @@
-# Robô 1
+### Robô 1
 
-### Primeiro robô deverá ter a seguinte estrategia 
+#### Especificações:
+* Prevê o movimento inimigo
+* Tiro lento. 
 
 O primeiro robô terá como função "chamar a atenção" dos inimigos, ele deverá andar em forma de espiral em sentido horizontal.
  
