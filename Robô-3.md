@@ -1,9 +1,11 @@
-### Robô 3
+### Nocturne
 
 #### Especificações:
-* Prevê o movimento inimigo
-* Tiro rápido.
+* Prevê o movimento inimigo;
+* Tiro rápido;
+* Reconhece o aliado e não atira no mesmo;
 
- Caso bata em algum robô, ele deverá alterar a forma do tiro para lento e mais forte.
 
-![](https://github.com/tricknp/Robocode/blob/master/images/04e04d1a-f188-4012-ac69-0564950a7c62.jpeg)
+Nocturne é uma especie de robô marcador, ele tenta estar sempre perto do inimigo e atirando de forma rápida e precisa. Seu movimento é semelhante a uma meia lua, sempre relativo ao inimigo, conforme mostrado na imagem abaixo
+
+![](https://github.com/tricknp/Robocode/blob/master/images/Nocturne_ROBOT.png)
