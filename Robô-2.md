@@ -1,9 +1,12 @@
-### Robô 3
+### ProfessorX
 
 #### Especificações:
-* Prevê o movimento inimigo
-* Tiro médio.
-* Grande força no tiro. 
+* Prevê o movimento inimigo;
+* Tiro rápido;
+* Desvia dos tiros;
+* Reconhece o aliado e não atira no mesmo;
 
 
-![](https://github.com/tricknp/Robocode/blob/master/images/9ad06193-cd41-4ab8-962f-0009d35a26eb%20(1).jpeg)
+ProfessorX é uma especie de SpinBot tunado, o movimento é praticamente o mesmo de um SpinBot, mudando apenas o seu comportamento e inteligencia. Na imagem abaixo mostra uma demonstração de sua movimentação. 
+
+![](https://github.com/tricknp/Robocode/blob/master/images/ProfessorX_ROBOT.png)
