@@ -1,9 +1,14 @@
-### Robô 1
+### Thor
 
 #### Especificações:
-* Prevê o movimento inimigo
-* Tiro lento. 
+* Robô Líder;
+* Prevê o movimento inimigo;
+* Tiro rápido;
+* Desvia dos tiros;
+* Reconhece o aliado e não atira no mesmo;
 
-O primeiro robô terá como função de "chamar a atenção" dos inimigos. Ele deverá andar em forma de espiral em sentido horizontal.
 
-![](https://github.com/tricknp/Robocode/blob/master/images/2b80ba66-0b0a-4730-8151-2de11ab9ea13.jpeg)
+Thor é o robô líder, seu movimento é semelhante a um SpinBot, porém, seus giros são feitos de forma mais aberta.
+Quando Thor encosta na parede, o mesmo começa a fazer movimentos de meio circulo entre as bordas da parede, conforme mostrado na imagem abaixo.
+
+![](https://github.com/tricknp/Robocode/blob/master/images/Thor_ROBOT.png)
